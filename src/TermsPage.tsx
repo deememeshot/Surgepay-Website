@@ -52,7 +52,7 @@ export default function TermsPage() {
 <ul>
 <li>these Terms;</li>
 <li>our <a href="https://www.surgepay.money/privacy">Privacy Policy</a>;</li>
-<li>the <a href="https://cybrid.xyz/legal/user-agreement">Cybrid User Agreement</a>, which governs your relationship with the licensed partner entities that provide money transmission, payment processing, and related regulated services (see Sections 2.2 and 2.4); and</li>
+<li>the <a href="https://cybrid.xyz/legal/user-agreement">Cybrid User Agreement</a>, which governs your relationship with the licensed partner entities that provide money transmission, payment processing, and related regulated services (see Sections 2.2 and 2.3); and</li>
 <li>any other supplemental terms applicable to specific features of the Services.</li>
 </ul>
 <p>If you do not agree to these Terms, you cannot access or use the Services.</p>
@@ -65,16 +65,14 @@ export default function TermsPage() {
 <h3>2.2 Licensed Partners</h3>
 <p>Our Services are powered by the following entities:</p>
 <p><strong>Cybrid Technology Inc.</strong> (&quot;Cybrid Technology&quot;) — A Canadian federal corporation that provides the payments technology platform through which the Services are delivered and that connects you with the regulated entities below. Your use of the Services is governed by the <strong><a href="https://cybrid.xyz/legal/user-agreement">Cybrid User Agreement</a></strong>. Cybrid Technology&#39;s privacy policy is available at <a href="https://cybrid.xyz/legal/privacy-policy-cybrid-tech">https://cybrid.xyz/legal/privacy-policy-cybrid-tech</a>.</p>
-<p><strong>Cybrid, Inc.</strong> (&quot;Cybrid USA&quot;) — A Delaware corporation based in New Jersey, holding Money Service Business (MSB) License No. 31000246961737 in the United States, providing on-ramp, payment processing, and compliance services. Because all Surgepay users are United States residents, Cybrid USA is the regulated affiliate that provides your services. Cybrid USA&#39;s supplemental terms are available at <a href="https://cybrid.xyz/legal/user-agreement-cybrid-usa-terms">https://cybrid.xyz/legal/user-agreement-cybrid-usa-terms</a> and its privacy policy at <a href="https://cybrid.xyz/legal/privacy-policy-usa">https://cybrid.xyz/legal/privacy-policy-usa</a>.</p>
+<p><strong>Cybrid, Inc.</strong> (&quot;Cybrid USA&quot;) — A Delaware corporation based in New Jersey, holding Money Service Business (MSB) License No. 31000246961737 in the United States, providing payment processing and compliance services. Because all Surgepay users are United States residents, Cybrid USA is the regulated affiliate that provides your services. Cybrid USA&#39;s supplemental terms are available at <a href="https://cybrid.xyz/legal/user-agreement-cybrid-usa-terms">https://cybrid.xyz/legal/user-agreement-cybrid-usa-terms</a> and its privacy policy at <a href="https://cybrid.xyz/legal/privacy-policy-usa">https://cybrid.xyz/legal/privacy-policy-usa</a>.</p>
 <p><strong>Cybrid Canada Inc.</strong> (&quot;Cybrid Canada&quot;) — A Canadian federal corporation holding Canadian MSB License No. M22090366. Cybrid Canada&#39;s terms are available at <a href="https://cybrid.xyz/legal/user-agreement-cybrid-canada-terms">https://cybrid.xyz/legal/user-agreement-cybrid-canada-terms</a> and its privacy policy at <a href="https://cybrid.xyz/legal/privacy-policy-canada">https://cybrid.xyz/legal/privacy-policy-canada</a>.</p>
-<p><strong>Saber Money</strong> — An FIU-licensed entity in India providing off-ramp, foreign exchange conversion, and INR delivery services.</p>
+<p><strong>Saber Money</strong> — An FIU-licensed entity in India providing foreign exchange conversion and INR delivery services.</p>
 <p><strong>Plaid Inc.</strong> — Providing secure bank account linking and verification services.</p>
 <p>Surgepay acts solely as the technology layer that orchestrates the transfer workflow between you and these partner entities. Your relationship for the purposes of money transmission, KYC, and fund custody is directly with these entities and is governed by their respective terms of service, which are linked above and are also made available to you during onboarding and from within the Services.</p>
-<h3>2.3 Stablecoin-Based Transfer Rail</h3>
-<p>To facilitate cross-border transfers, our partner infrastructure may convert your U.S. dollar funds into stablecoins (such as USDC) for the purpose of transmitting value across borders, and subsequently convert those stablecoins into Indian Rupees (INR) for deposit into your designated Indian bank account. You acknowledge and understand the risks associated with this process as described in Section 12 of these Terms.</p>
-<h3>2.4 Your Direct Agreement with Cybrid</h3>
+<h3>2.3 Your Direct Agreement with Cybrid</h3>
 <p><strong>What it is.</strong> In addition to these Terms, you enter into a direct agreement with Cybrid — the Cybrid User Agreement — which governs the technology and regulated services that Cybrid and its national affiliates provide to you through Surgepay. You can review it at any time at <strong><a href="https://cybrid.xyz/legal/user-agreement">https://cybrid.xyz/legal/user-agreement</a></strong>.</p>
-<p><strong>Effective date and acceptance.</strong> An updated Cybrid User Agreement takes effect on <strong>October 1, 2026</strong>. Unless you notify us that you wish to stop using the Services, you will be bound by the updated agreement from that date, and by continuing to use the Services you confirm your acceptance of it. If you do not agree to the Cybrid User Agreement, you must stop using the Services and may close your account under Section 14.1.</p>
+<p><strong>Effective date and acceptance.</strong> An updated Cybrid User Agreement takes effect on <strong>October 1, 2026</strong>. Unless you notify us that you wish to stop using the Services, you will be bound by the updated agreement from that date, and by continuing to use the Services you confirm your acceptance of it. If you do not agree to the Cybrid User Agreement, you must stop using the Services and may close your account under Section 13.1.</p>
 <p><strong>How to review it.</strong> The Cybrid User Agreement, the Cybrid Privacy Policy, and the Cybrid Privacy Notice are linked from these Terms, from our Privacy Policy, and from our website footer, and are accessible from within the Services at any time.</p>
 <p><strong>Order of precedence.</strong> These Terms govern your relationship with Surgepay. The Cybrid User Agreement and the applicable Cybrid national affiliate terms govern your relationship with the Cybrid entities. Where the two conflict on a matter concerning Cybrid&#39;s own services — including money transmission, custody, settlement, transaction reversals, set-off, or Cybrid&#39;s liability to you — the Cybrid documents control. Where they conflict on a matter concerning Surgepay&#39;s own services, fees, or obligations to you, these Terms control. Nothing in these Terms limits any non-waivable right you may have under applicable law.</p>
 <p><strong>Changes to the Cybrid agreement.</strong> Cybrid may amend its user agreement on notice in accordance with that agreement&#39;s own amendment provisions. Where we receive notice of a material amendment, we will pass that notice on to you via WhatsApp, email, or a posting on our website.</p>
@@ -84,14 +82,12 @@ export default function TermsPage() {
 <ul>
 <li><strong>&quot;ACH&quot;</strong> means the Automated Clearing House network, an electronic funds transfer system used for processing direct debit transactions from your U.S. bank account.</li>
 <li><strong>&quot;Business Day&quot;</strong> means any day that is not a Saturday, Sunday, or a public holiday in the United States on which banks in the United States are open for business.</li>
-<li><strong>&quot;Cryptocurrency&quot;</strong> or <strong>&quot;Crypto&quot;</strong> means any digital or virtual currency, including stablecoins such as USDC, that uses cryptographic technology and operates on a blockchain or distributed ledger.</li>
 <li><strong>&quot;Cybrid&quot;</strong> means Cybrid Technology Inc. together with its national affiliates identified in Section 2.2, or the particular Cybrid entity providing the relevant service, as the context requires.</li>
 <li><strong>&quot;Cybrid User Agreement&quot;</strong> means the user agreement between you and Cybrid available at <a href="https://cybrid.xyz/legal/user-agreement">https://cybrid.xyz/legal/user-agreement</a>, together with the applicable national affiliate terms and any policies incorporated into it by reference.</li>
 <li><strong>&quot;INR&quot;</strong> means Indian Rupees, the official currency of the Republic of India.</li>
 <li><strong>&quot;KYC&quot;</strong> means Know Your Customer, the identity verification process required by law before you can use certain Services.</li>
 <li><strong>&quot;NRO Account&quot;</strong> means a Non-Resident Ordinary account maintained in India, which is an Indian bank account held in the name of a Non-Resident Indian (NRI) for managing income earned in India.</li>
 <li><strong>&quot;Services&quot;</strong> means all products, services, features, technologies, and functionalities offered by Surgepay, including the website, WhatsApp interface, and all related applications.</li>
-<li><strong>&quot;Stablecoin&quot;</strong> means a type of cryptocurrency designed to maintain a stable value relative to a reference asset, such as the U.S. dollar (e.g., USDC).</li>
 <li><strong>&quot;Transfer&quot;</strong> means a cross-border money transfer initiated through the Services from the United States to India.</li>
 <li><strong>&quot;USD&quot;</strong> means United States Dollars, the official currency of the United States of America.</li>
 <li><strong>&quot;Unauthorized Transaction&quot;</strong> means a Transfer initiated from your account without your knowledge or consent that does not benefit you.</li>
@@ -226,39 +222,23 @@ export default function TermsPage() {
 <p>You acknowledge that our licensed partners hold equivalent rights under their own agreements with you, and that we or they may be prohibited by law from telling you the reason for a particular decision.</p>
 </section>
 <section>
-<h2>12. Cryptocurrency and Stablecoin Risk Disclosures</h2>
-<p><strong>IMPORTANT RISK DISCLOSURE:</strong> Our partner infrastructure utilizes stablecoins (such as USDC) as an intermediary rail for cross-border value transfer. By using the Services, you acknowledge and accept the following risks:</p>
-<ul>
-<li><strong>No Government Insurance:</strong> Cryptocurrencies, including stablecoins, are not insured by the FDIC, SIPC, or any other governmental agency.</li>
-<li><strong>Price and Liquidity Risk:</strong> While stablecoins are designed to maintain a stable value, there is no guarantee they will maintain their peg at all times.</li>
-<li><strong>Cybersecurity Risk:</strong> Cryptocurrency exchanges and blockchain networks have been subject to cyberattacks and security incidents. Recovery of lost or stolen cryptocurrency may not be possible.</li>
-<li><strong>No Central Bank Protection:</strong> Cryptocurrencies are not issued or controlled by any central bank.</li>
-<li><strong>Regulatory Risk:</strong> Changes to applicable law or regulation may adversely affect the use, transfer, exchange, or value of cryptocurrencies.</li>
-<li><strong>Not Legal Tender:</strong> Cryptocurrencies are not legal tender and are not backed by any government.</li>
-<li><strong>Irreversibility:</strong> Cryptocurrency and stablecoin transactions are, in almost all cases, final and cannot be reversed by anyone, including Surgepay or our partners.</li>
-<li><strong>Network Risk:</strong> Blockchain networks may experience congestion, forks, failures, or attacks that delay or prevent a transaction.</li>
-<li><strong>Market Confidence Risk:</strong> The value of cryptocurrency depends on the continued willingness of market participants to use it.</li>
-</ul>
-<p>In the ordinary course of a transfer, your exposure to cryptocurrency risk is limited to the brief period during which value is transmitted across borders via the stablecoin rail. Surgepay does not hold cryptocurrency on your behalf. Further risk disclosures applicable to the Cybrid platform appear in the Cybrid User Agreement.</p>
-</section>
-<section>
-<h2>13. Error Resolution and Unauthorized Transactions</h2>
-<h3>13.1 Regulation E Rights</h3>
+<h2>12. Error Resolution and Unauthorized Transactions</h2>
+<h3>12.1 Regulation E Rights</h3>
 <p>For transfers that involve electronic fund transfers from your U.S. bank account, your rights and our obligations are governed by the Electronic Fund Transfer Act (EFTA) and Regulation E. Nothing in these Terms or in the Cybrid User Agreement limits any non-waivable right you have under EFTA, Regulation E, or other applicable consumer protection law.</p>
-<h3>13.2 Reporting Errors</h3>
+<h3>12.2 Reporting Errors</h3>
 <p>If you believe an error has occurred in connection with a transfer, contact us immediately at <a href="mailto:support@surgepay.money">support@surgepay.money</a> or through WhatsApp. You should report errors within one hundred eighty (180) days of the date we notified you of the transfer.</p>
-<h3>13.3 Types of Errors</h3>
+<h3>12.3 Types of Errors</h3>
 <p>Errors may include: incorrect amounts sent or received; computational errors affecting the exchange rate or fees; funds not made available to the recipient by the disclosed date; and missing transactions in your account records.</p>
-<h3>13.4 Investigation and Resolution</h3>
+<h3>12.4 Investigation and Resolution</h3>
 <p>We will investigate reported errors and provide a determination within ninety (90) days, with an initial response within ten (10) Business Days.</p>
-<h3>13.5 Unauthorized Transactions</h3>
+<h3>12.5 Unauthorized Transactions</h3>
 <p>If you believe an unauthorized transaction has occurred on your account, notify us immediately. Prompt reporting (within thirty (30) days) qualifies you for full protection against unauthorized transactions.</p>
 </section>
 <section>
-<h2>14. Account Suspension and Termination</h2>
-<h3>14.1 By You</h3>
-<p>You may close your account at any time by contacting us at <a href="mailto:support@surgepay.money">support@surgepay.money</a> or through WhatsApp. If you do not wish to be bound by the Cybrid User Agreement described in Section 2.4, you should close your account and stop using the Services.</p>
-<h3>14.2 By Surgepay</h3>
+<h2>13. Account Suspension and Termination</h2>
+<h3>13.1 By You</h3>
+<p>You may close your account at any time by contacting us at <a href="mailto:support@surgepay.money">support@surgepay.money</a> or through WhatsApp. If you do not wish to be bound by the Cybrid User Agreement described in Section 2.3, you should close your account and stop using the Services.</p>
+<h3>13.2 By Surgepay</h3>
 <p>We reserve the right to suspend, limit, or terminate your account and access to the Services at any time, with or without notice, for any reason, including but not limited to:</p>
 <ul>
 <li>Violation of these Terms, the Cybrid User Agreement, or any applicable law or regulation;</li>
@@ -270,62 +250,62 @@ export default function TermsPage() {
 </ul>
 </section>
 <section>
-<h2>15. Intellectual Property</h2>
+<h2>14. Intellectual Property</h2>
 <p>All content, software, technology, trademarks, trade names, logos, and other intellectual property associated with the Services are owned by or licensed to Surgepay and are protected by applicable copyright, trademark, patent, and other intellectual property laws.</p>
 </section>
 <section>
-<h2>16. Third-Party Services</h2>
+<h2>15. Third-Party Services</h2>
 <p>The Services may contain links to or integrate with third-party services. Your use of third-party services is subject to their respective terms and privacy policies. Surgepay does not control, endorse, or assume responsibility for any third-party services.</p>
-<p>This Section does not apply to the Cybrid User Agreement or the Cybrid privacy documents referenced in Sections 1, 2.2 and 2.4. Those documents form part of the arrangements under which the Services are provided to you, and are addressed by Section 2.4 rather than by this Section.</p>
+<p>This Section does not apply to the Cybrid User Agreement or the Cybrid privacy documents referenced in Sections 1, 2.2 and 2.3. Those documents form part of the arrangements under which the Services are provided to you, and are addressed by Section 2.3 rather than by this Section.</p>
 </section>
 <section>
-<h2>17. Disclaimer of Warranties</h2>
+<h2>16. Disclaimer of Warranties</h2>
 <p>THE SERVICES ARE PROVIDED &quot;AS IS&quot; AND &quot;AS AVAILABLE&quot; WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE, INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.</p>
 </section>
 <section>
-<h2>18. Limitation of Liability</h2>
+<h2>17. Limitation of Liability</h2>
 <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL SURGEPAY, ITS OFFICERS, DIRECTORS, EMPLOYEES, AGENTS, PARTNERS, OR LICENSORS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES.</p>
 <p>SURGEPAY&#39;S TOTAL AGGREGATE LIABILITY FOR ALL CLAIMS SHALL NOT EXCEED THE TOTAL FEES PAID BY YOU TO SURGEPAY DURING THE TWELVE (12) MONTHS IMMEDIATELY PRECEDING THE EVENT, OR ONE HUNDRED U.S. DOLLARS (USD $100.00), WHICHEVER IS GREATER.</p>
 <p>This Section limits Surgepay&#39;s liability only. The liability of each Cybrid entity to you is limited separately under the Cybrid User Agreement, and no Cybrid entity is liable for Surgepay&#39;s acts or omissions, nor Surgepay for theirs.</p>
 </section>
 <section>
-<h2>19. Indemnification</h2>
+<h2>18. Indemnification</h2>
 <p>You agree to defend, indemnify, and hold harmless Surgepay and its officers, directors, employees, agents, affiliates, licensors, and partners from and against any and all claims, liabilities, damages, losses, costs, and expenses arising out of or in connection with your use of the Services, your violation of these Terms, or your provision of inaccurate information.</p>
 </section>
 <section>
-<h2>20. Dispute Resolution and Arbitration</h2>
-<h3>20.1 Informal Resolution</h3>
+<h2>19. Dispute Resolution and Arbitration</h2>
+<h3>19.1 Informal Resolution</h3>
 <p>Before initiating any formal dispute resolution process, you agree to first contact us at <a href="mailto:support@surgepay.money">support@surgepay.money</a> and attempt to resolve the dispute informally for a period of at least thirty (30) days.</p>
-<h3>20.2 Binding Arbitration</h3>
+<h3>19.2 Binding Arbitration</h3>
 <p>IF INFORMAL RESOLUTION IS UNSUCCESSFUL, ANY DISPUTE SHALL BE RESOLVED BY BINDING ARBITRATION ADMINISTERED BY THE SINGAPORE INTERNATIONAL ARBITRATION CENTRE (&quot;SIAC&quot;) UNDER ITS ARBITRATION RULES. The arbitration shall be conducted by a single arbitrator in the English language. The seat of arbitration shall be Singapore.</p>
-<h3>20.3 Class Action Waiver</h3>
+<h3>19.3 Class Action Waiver</h3>
 <p>YOU AND SURGEPAY AGREE THAT EACH PARTY MAY BRING CLAIMS AGAINST THE OTHER ONLY IN AN INDIVIDUAL CAPACITY AND NOT AS A PLAINTIFF OR CLASS MEMBER IN ANY PURPORTED CLASS, CONSOLIDATED, OR REPRESENTATIVE PROCEEDING.</p>
-<h3>20.4 Jury Trial Waiver</h3>
+<h3>19.4 Jury Trial Waiver</h3>
 <p>YOU AND SURGEPAY EACH WAIVE THE RIGHT TO A TRIAL BY JURY.</p>
-<h3>20.5 Disputes Involving Cybrid</h3>
-<p>Sections 20.1 through 20.4 and Section 21 apply to disputes between you and Surgepay. They do not apply to disputes between you and any Cybrid entity. Disputes with a Cybrid entity are governed by the dispute resolution, governing law, and forum provisions of the Cybrid User Agreement and the applicable national affiliate terms.</p>
+<h3>19.5 Disputes Involving Cybrid</h3>
+<p>Sections 19.1 through 19.4 and Section 20 apply to disputes between you and Surgepay. They do not apply to disputes between you and any Cybrid entity. Disputes with a Cybrid entity are governed by the dispute resolution, governing law, and forum provisions of the Cybrid User Agreement and the applicable national affiliate terms.</p>
 </section>
 <section>
-<h2>21. Governing Law</h2>
-<p>These Terms shall be governed by and construed in accordance with the laws of Singapore, without regard to its conflict of law principles, subject to Section 20.5 and to any non-waivable protections available to you under the law of your place of residence.</p>
+<h2>20. Governing Law</h2>
+<p>These Terms shall be governed by and construed in accordance with the laws of Singapore, without regard to its conflict of law principles, subject to Section 19.5 and to any non-waivable protections available to you under the law of your place of residence.</p>
 </section>
 <section>
-<h2>22. Force Majeure</h2>
-<p>Surgepay shall not be liable for any failure or delay in performance of its obligations under these Terms where such failure or delay results from circumstances beyond Surgepay&#39;s reasonable control, including but not limited to acts of God, natural disasters, pandemics, war, terrorism, government actions, sanctions, cyberattacks, or disruptions in banking, blockchain, or payment systems, or the acts or omissions of our licensed partners.</p>
+<h2>21. Force Majeure</h2>
+<p>Surgepay shall not be liable for any failure or delay in performance of its obligations under these Terms where such failure or delay results from circumstances beyond Surgepay&#39;s reasonable control, including but not limited to acts of God, natural disasters, pandemics, war, terrorism, government actions, sanctions, cyberattacks, or disruptions in banking or payment systems, or the acts or omissions of our licensed partners.</p>
 </section>
 <section>
-<h2>23. Communications</h2>
+<h2>22. Communications</h2>
 <p>You consent to receive electronic communications from Surgepay and, where applicable, from our licensed partners, regarding your account and the Services. Communications may be sent via WhatsApp, email, SMS, or posted on our website. We primarily use WhatsApp to communicate with you. You agree that electronic delivery satisfies any requirement that a communication be in writing, and you confirm that you are able to access and retain electronic records.</p>
 </section>
 <section>
-<h2>24–27. General Provisions</h2>
+<h2>23–26. General Provisions</h2>
 <p><strong>Severability:</strong> If any provision of these Terms is found to be invalid or unenforceable, the remaining provisions shall remain in full force and effect.</p>
-<p><strong>Entire Agreement:</strong> These Terms, together with the Privacy Policy, the Cybrid User Agreement and applicable Cybrid national affiliate terms referenced in Sections 2.2 and 2.4, and any supplemental terms, constitute the entire agreement between you and Surgepay in respect of the Services. Where these Terms and the Cybrid documents conflict, the order of precedence in Section 2.4 applies.</p>
+<p><strong>Entire Agreement:</strong> These Terms, together with the Privacy Policy, the Cybrid User Agreement and applicable Cybrid national affiliate terms referenced in Sections 2.2 and 2.3, and any supplemental terms, constitute the entire agreement between you and Surgepay in respect of the Services. Where these Terms and the Cybrid documents conflict, the order of precedence in Section 2.3 applies.</p>
 <p><strong>Assignment:</strong> You may not assign or transfer your rights or obligations under these Terms without our prior written consent. Surgepay may assign its rights without restriction.</p>
 <p><strong>No Waiver:</strong> Our failure to enforce any right or provision of these Terms shall not constitute a waiver of such right or provision.</p>
 </section>
 <section>
-<h2>28. Contact Information</h2>
+<h2>27. Contact Information</h2>
 <p><strong>SURGEPAYXYZ, LLC</strong> (d/b/a Surgepay)</p>
 <p>1111B S Governors Ave<br />
 Dover, Delaware 19904, USA</p>

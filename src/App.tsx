@@ -200,7 +200,6 @@ export default function App() {
   const amt = parseFloat(String(amount).replace(/[^0-9.]/g, '')) || 0;
   const faqs = [
     ['What is Surgepay?', 'Surgepay is a WhatsApp first US to India remittance platform built for Indians in the US, offering instant transfers, Google matching rates, and zero hidden fees. No additional application downloads required.'],
-    ['How is Surgepay different from traditional banking systems?', 'Traditional providers often charge hidden FX markups and slower settlement times. Surgepay uses a mix of traditional banking and stablecoin infrastructure in a compliant manner to enable faster, more transparent transfers.'],
     ['How fast are transfers?', 'Most transfers are completed within minutes depending on banking partner availability and verification status. Ideally, transfers are instant.'],
     ['Are there any hidden fees?', 'No hidden fees. No surprise deductions. The rate you see is the rate you get. We aim to consistently offer rates matching or better than Google rates till December 31st 2027.'],
     ['Is Surgepay safe?', 'Yes. We work with regulated banking and payment partners and follow strict KYC, AML, and compliance standards.'],

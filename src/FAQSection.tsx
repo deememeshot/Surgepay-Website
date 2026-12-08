@@ -8,10 +8,6 @@ const faqs = [
     answer: "Surgepay is a WhatsApp first US to India remittance platform built for Indians in the US, offering instant transfers, Google matching rates, and zero hidden fees. No additional application downloads required."
   },
   {
-    question: "How is Surgepay different from traditional banking systems?",
-    answer: "Traditional providers often charge hidden FX markups and slower settlement times. Surgepay uses a mix of traditional banking and stablecoin infrastructure in a compliant manner to enable faster, more transparent transfers."
-  },
-  {
     question: "How fast are transfers?",
     answer: "Most transfers are completed within minutes depending on banking partner availability and verification status. Ideally, transfers are instant."
   },

@@ -107,7 +107,7 @@ export default function PrivacyPage() {
 <ul>
 <li>Complying with applicable anti-money laundering (AML), know your customer (KYC), and counter-terrorism financing (CTF) requirements;</li>
 <li>Complying with the Bank Secrecy Act (BSA), USA PATRIOT Act, FinCEN regulations, OFAC sanctions, FEMA, RBI guidelines, PMLA, and other applicable laws;</li>
-<li>Meeting information-sharing obligations that apply to transfers of funds and digital assets, including &quot;travel rule&quot; requirements, as described in Section 5.6;</li>
+<li>Meeting information-sharing obligations that apply to transfers of funds, as described in Section 5.6;</li>
 <li>Responding to lawful requests from law enforcement, regulatory authorities, or courts;</li>
 <li>Maintaining records as required by applicable law; and</li>
 <li>Reporting transactions to tax authorities as legally required.</li>
@@ -156,7 +156,7 @@ export default function PrivacyPage() {
 </tr>
 <tr>
 <td><strong>Cybrid, Inc.</strong> (&quot;Cybrid USA&quot;)</td>
-<td>On-ramp, payment processing, compliance (United States)</td>
+<td>Payment processing, compliance (United States)</td>
 <td><a href="https://cybrid.xyz/legal/privacy-policy-usa">https://cybrid.xyz/legal/privacy-policy-usa</a> and <a href="https://cybrid.xyz/legal/privacy-notice-usa">https://cybrid.xyz/legal/privacy-notice-usa</a></td>
 </tr>
 <tr>
@@ -166,7 +166,7 @@ export default function PrivacyPage() {
 </tr>
 <tr>
 <td><strong>Saber Money</strong></td>
-<td>Off-ramp, FX conversion, INR delivery (India)</td>
+<td>FX conversion, INR delivery (India)</td>
 <td>Available on request</td>
 </tr>
 <tr>
@@ -186,8 +186,8 @@ export default function PrivacyPage() {
 <p>We may share your information with third parties when you have provided explicit consent to do so.</p>
 <h3>5.6 Information Sharing Required to Process Transfers</h3>
 <p>Certain information sharing is a mandatory feature of the payment networks and regulatory regimes through which your transfers move, rather than a discretionary choice by Surgepay.</p>
-<p>By using the Services, you authorize Surgepay and our licensed partners to collect, use, and share information about you and your transactions with the operators of the payment networks and rails used to process your transfer, with correspondent and beneficiary financial institutions, and with other providers, as required by the rules of those networks and by applicable law. This includes information-sharing requirements that apply to transfers of funds and digital assets, commonly known as &quot;travel rule&quot; requirements, under which originator and beneficiary details must accompany a transfer.</p>
-<p>Our partners may request additional information about your bank accounts, wallets, source of funds, and the parties to a transaction. Pending receipt of that information, a transfer may be delayed, declined, or reversed.</p>
+<p>By using the Services, you authorize Surgepay and our licensed partners to collect, use, and share information about you and your transactions with the operators of the payment networks and rails used to process your transfer, with correspondent and beneficiary financial institutions, and with other providers, as required by the rules of those networks and by applicable law. This includes information-sharing requirements that apply to transfers of funds, under which originator and beneficiary details must accompany a transfer.</p>
+<p>Our partners may request additional information about your bank accounts, source of funds, and the parties to a transaction. Pending receipt of that information, a transfer may be delayed, declined, or reversed.</p>
 <p>Where you provide us with information about another person, you confirm that you have obtained any consent required for us and our partners to use it for these purposes.</p>
 </section>
 <section>
